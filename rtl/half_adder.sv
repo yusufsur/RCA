@@ -1,0 +1,16 @@
+`timescale 1ns / 1ns
+//////////////////////////////////////////////////////////////////////////////////
+// Engineer: Yusuf SUR
+// Engineer: yusuf.sur@sabanciuniv.edu
+//////////////////////////////////////////////////////////////////////////////////
+module half_adder (
+  input   a_i,
+  input   b_i,
+  output  s_o,
+  output  c_o
+);
+  
+  assign s_o = a_i ^ b_i;
+  assign c_o = a_i & b_i;
+  
+endmodule
